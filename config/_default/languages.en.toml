@@ -1,3 +1,5 @@
+title = "HKJV"
+
 [languages.en.params]
 disabled = false
 locale = "en"

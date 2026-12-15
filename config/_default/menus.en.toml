@@ -79,6 +79,12 @@
   weight = 20
 
 [[main]]
+name = "Articles"
+url = "https://hkjv0.github.io/HKJV-Blog/"
+identifier = "Articles"
+weight = 25
+
+[[main]]
   name = "Contact"
   pageRef = "contact"
   weight = 30

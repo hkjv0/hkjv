@@ -8,7 +8,7 @@ title = 'Projects'
 
 I document my hands-on work, technical guides and lab notes on my dedicated knowledge base at [HKJV Security Blog and more](https://hkjv0.github.io/HKJV-Blog/). Current ongoing (Some not public for now) projects include:
 
-* **Qubes OS Automation Scripts:** Custom scripts for personal use for daily workflows in Qubes OS.
+* **[Qubes OS Scripts:](https://github.com/hkjv0/Qubes-Scripts/)** My personal Qubes OS scripts for automating Fedora templates with security-focused defaults, tailored to Qubes’ compartmentalized environment. Work in progress as I migrate and document more of my setups..
 
 * **General Linux Hardening & Utility Scripts:** Standalone bash utilities adapted from my Qubes OS workflows for standard linux distributions.
 
